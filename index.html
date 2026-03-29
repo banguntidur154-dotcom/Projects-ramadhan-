@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="description" content="aplikasi tracker uang sederhana buatan sendiri">
+    <meta name="theme-color" content="#0f172a">
+    <title>tracker Uang - Darman</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+  </head>
+   <body>
+    <h2>tracker uang</h2>
+    <p>by:dsr</p>
+    <input id="ket" placeholder="keterangan">
+    <select id="tipe">
+     <option>masuk</option>
+     <option>keluar</option>
+    </select>
+    
+    <input id="jumlah" type="number" placeholder="jumlah">
+    <button onclick="tambahdata()">tambah</button>
+    
+    <h3>data:</h3>
+    <ul id="list"></ul>
+    
+    <h3>total masuk: <span id="masuk">0</span></h3>
+    <h3>total keluar: <span id="keluar">0</span></h3>
+    <h3>sisa: <span id="sisa">0</span></h3>
+    <canvas id="chart" width="300" height="300"></canvas>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
